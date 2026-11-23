@@ -40,7 +40,6 @@ class Commands
 {
 protected:
 	ProxyNodePtr _proxy;
-	Handle _truth_key;
 
 	/// True, if the _space_map below is being used, and AtomSpaces need
 	/// to be sent and received.

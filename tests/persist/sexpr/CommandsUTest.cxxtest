@@ -397,7 +397,10 @@ void CommandsUTest::test_get_values()
 	h->setValue(key, createFloatValue(std::vector<double>{4, 5, 6}));
 	h->setValue(fiz, createStringValue(std::vector<std::string>{"a", "b"}));
 	h->setValue(buz, ValueCast(createFloatValue(std::vector<double>{3, 0.4, 42})));
-	h->setValue(truth_key(), createFloatValue(std::vector<double>{0.1, 0.9}));
+
+	h->setValue(
+		createNode(PREDICATE_NODE, "*-TruthValueKey-*"),
+		createFloatValue(std::vector<double>{0.1, 0.9}));
 
 	std::string in = "(cog-keys->alist (Concept \"a\"))";
 
