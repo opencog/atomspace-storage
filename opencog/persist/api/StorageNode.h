@@ -144,6 +144,19 @@ public:
 	// Operations regarding specific atomspace contents.
 
 	/**
+	 * Return true if the indicated Atom is held in the remote storage.
+	 * This is a synchronous existence query: it must not fetch the Atom,
+	 * attach Values, or otherwise modify the local AtomSpace.
+	 *
+	 * Backends that do not support this query should leave the default
+	 * implementation in place; it reports the operation as unsupported.
+	 */
+	virtual bool have_atom(const Handle&)
+	{
+		throw IOException(TRACE_INFO, "Not implemented!");
+	}
+
+	/**
 	 * Make sure all atom writes have completed, before returning.
 	 * This only has an effect when the atomspace is backed by some
 	 * sort of storage, or is sending atoms to some remote location
