@@ -1,5 +1,7 @@
 AtomSpace I/O: The StorageNode API
 ----------------------------------
+[![CircleCI](https://circleci.com/gh/opencog/atomspace-storage.svg?style=svg)](https://circleci.com/gh/opencog/atomspace-storage)
+
 This
 [AtomSpace](https://github.com/opencog/atomspace)
 module contains the base class, called the
