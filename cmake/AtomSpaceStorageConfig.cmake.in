@@ -20,6 +20,10 @@ set(ATOMSPACE_STORAGE_LIBRARIES
 	tlb
 )
 
+# The TLB is used standalone by some consumers; name it explicitly so
+# that they do not have to hardcode the library name.
+set(ATOMSPACE_TLB_LIBRARY tlb)
+
 set(ATOMSPACE_STORAGE_DATA_DIR "@CMAKE_INSTALL_PREFIX@/share/opencog")
 set(ATOMSPACE_STORAGE_INCLUDE_DIR "@CMAKE_INSTALL_PREFIX@/include/")
 set(ATOMSPACE_STORAGE_VERSION "@PROJECT_VERSION@")
