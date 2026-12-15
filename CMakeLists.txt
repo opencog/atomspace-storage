@@ -169,7 +169,7 @@ FIND_PACKAGE(Doxygen)
 # ===================================================================
 # Show a summary of what we found, what we will do.
 
-SUMMARY_ADD("AtomSpace Storage" "AtomSpace persistence backend" HAVE_ATOMSPACE)
+SUMMARY_ADD("AtomSpace Storage" "AtomSpace persistence backend" ATOMSPACE_FOUND)
 SUMMARY_ADD("Doxygen"    "Code documentation" DOXYGEN_FOUND)
 SUMMARY_ADD("Unit tests" "Unit tests" CXXTEST_FOUND)
 
