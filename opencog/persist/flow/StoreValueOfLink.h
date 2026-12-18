@@ -41,7 +41,7 @@ private:
 	void init(void);
 
 public:
-	StoreValueOfLink(const HandleSeq&&, Type = STORE_VALUE_OF_LINK);
+	StoreValueOfLink(HandleSeq&&, Type = STORE_VALUE_OF_LINK);
 	StoreValueOfLink(const StoreValueOfLink&) = delete;
 	StoreValueOfLink& operator=(const StoreValueOfLink&) = delete;
 

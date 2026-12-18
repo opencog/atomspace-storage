@@ -41,7 +41,7 @@ private:
 	void init(void);
 
 public:
-	FetchValueOfLink(const HandleSeq&&, Type = FETCH_VALUE_OF_LINK);
+	FetchValueOfLink(HandleSeq&&, Type = FETCH_VALUE_OF_LINK);
 	FetchValueOfLink(const FetchValueOfLink&) = delete;
 	FetchValueOfLink& operator=(const FetchValueOfLink&) = delete;
 

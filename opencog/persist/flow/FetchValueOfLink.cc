@@ -28,7 +28,7 @@
 
 using namespace opencog;
 
-FetchValueOfLink::FetchValueOfLink(const HandleSeq&& oset, Type t)
+FetchValueOfLink::FetchValueOfLink(HandleSeq&& oset, Type t)
 	: ValueOfLink(std::move(oset), t)
 {
 	if (not nameserver().isA(t, FETCH_VALUE_OF_LINK))
